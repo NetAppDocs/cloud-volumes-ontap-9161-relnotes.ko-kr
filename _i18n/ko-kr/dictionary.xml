@@ -889,4 +889,9 @@
   <block id="13cccf82829c452d3aec19fec4f5c89c" category="paragraph">Cloud Volumes ONTAP 9.16.1 P13 패치가 모든 클라우드 공급자를 위해 업그레이드 가능하게 되었습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
   <block id="fc8e67b0bd5bbf26831e34a1066ac996" category="inline-link-macro">P13 패치에서 수정된 버그 목록을 확인하십시오</block>
   <block id="bf44c877f50abe9dc5ccb90ef97cdffa" category="paragraph"><block ref="0d259c288204b1a79febc5f98a1e71dc" category="inline-link-macro-rx"></block>(NetApp Support Site 로그인 필요).</block>
+  <block id="fa8e0870998c1b390486f17e489a39a0" category="section-title">9.16.1 P16HF1 (2026년 11월 2일)</block>
+  <block id="7e3f3848e49cea1639242c469ba3398f" category="paragraph">이제 모든 클라우드 제공업체의 Cloud Volumes ONTAP에서 9.16.1 P16HF1 패치를 사용할 수 있습니다. 이 패치는 9.16.1용 ONTAP 핫픽스와 호환됩니다.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAP 시스템의 경우 Console에서 이 핫픽스로 업그레이드하라는 메시지가 표시될 수 있습니다. 하지만 이 핫픽스는 Console 에이전트 버전이 4.12.0 이상인 경우에만 지원됩니다. Console 에이전트 버전이 4.12.0 이전인 경우 해당 메시지를 무시하십시오.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 에이전트 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
